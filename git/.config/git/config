@@ -29,8 +29,8 @@ insteadOf = "https://codeberg.org/"
 insteadOf = "https://github.com/"
 
 [user]
-email = "vincent.fortin279@gmail.com"
-name = "pearl"
+email = "christof.fortin@gmail.com"
+name = "Christof-Fortin"
 
 [commit]
 gpgsign = true
