@@ -1,7 +1,22 @@
-.wf-panel .tray-button image,
-.wf-panel image.launcher{
-    transition: 500ms linear;
-    -gtk-icon-transform: scale(0.8);
+.wf-panel {
+  color: black;
+}
+
+.notification-popover {
+  min-width: 1000px;
+}
+
+.notification-popover revealer.notification > box > :first-child {
+    min-width: 930px;
+}
+
+.notification-popover revealer.notification > box > :last-child {
+  background: #CFDF25;
+  color: black;
+}
+
+.notification-popover .notification-contents {
+  min-width: 700px;
 }
 
 .wf-panel image.launcher:hover,
