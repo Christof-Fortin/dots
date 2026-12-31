@@ -1,0 +1,19 @@
+headerbar button.titlebutton,
+windowcontrols button {
+    background-color: transparent;
+    background-image: none;
+    color: #000000;
+    border-radius: 9999px;
+}
+
+headerbar button.titlebutton:hover,
+windowcontrols button:hover {
+    background-color: #ffea00;
+}
+
+headerbar,
+.titlebar {
+    background-color: #CFDF25;
+    background-image: none;
+    color: #000000;
+}
